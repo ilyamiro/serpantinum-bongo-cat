@@ -1,0 +1,9 @@
+{
+  "description": "Un gatto che suona i bonghi mentre scrivi e mentre c'è musica",
+  "taps": "Colpi: {count}",
+  "set_typing": "Suona mentre scrivi",
+  "set_typing_desc": "Il gatto sa solo che qualcosa è stato premuto o mosso, mai quale tasto",
+  "set_music": "Suona con la musica",
+  "set_sleep": "Si addormenta",
+  "set_sleep_desc": "Dopo un minuto senza scrittura né musica"
+}

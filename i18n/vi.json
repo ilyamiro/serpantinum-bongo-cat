@@ -1,0 +1,9 @@
+{
+  "description": "Chú mèo gõ trống khi bạn gõ phím và khi nhạc phát",
+  "taps": "Số lần gõ: {count}",
+  "set_typing": "Gõ trống khi bạn gõ phím",
+  "set_typing_desc": "Mèo chỉ biết có gì đó được nhấn hoặc di chuyển, không biết phím nào",
+  "set_music": "Gõ trống theo nhạc",
+  "set_sleep": "Ngủ",
+  "set_sleep_desc": "Sau một phút không gõ phím và không có nhạc"
+}

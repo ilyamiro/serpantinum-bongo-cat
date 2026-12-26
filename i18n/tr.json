@@ -1,0 +1,9 @@
+{
+  "description": "Siz yazarken ve müzik çalarken davul çalan bir kedi",
+  "taps": "Vuruşlar: {count}",
+  "set_typing": "Yazarken davul çal",
+  "set_typing_desc": "Kedi yalnızca bir şeye basıldığını veya hareket ettiğini bilir, hangi tuş olduğunu asla bilmez",
+  "set_music": "Müzikle davul çal",
+  "set_sleep": "Uykuya dal",
+  "set_sleep_desc": "Yazı veya müzik olmadan bir dakika sonra"
+}

@@ -1,0 +1,9 @@
+{
+  "description": "Mačka koja bubnja dok tipkate i dok svira glazba",
+  "taps": "Udarci: {count}",
+  "set_typing": "Bubnjaj dok tipkate",
+  "set_typing_desc": "Mačka zna samo da je nešto pritisnuto ili pomaknuto, nikad koja tipka",
+  "set_music": "Bubnjaj uz glazbu",
+  "set_sleep": "Zaspi",
+  "set_sleep_desc": "Nakon minute bez tipkanja i glazbe"
+}

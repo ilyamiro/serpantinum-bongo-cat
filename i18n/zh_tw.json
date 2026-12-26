@@ -1,0 +1,9 @@
+{
+  "description": "在你打字和播放音樂時跟著打鼓的貓",
+  "taps": "敲擊次數：{count}",
+  "set_typing": "打字時打鼓",
+  "set_typing_desc": "貓只知道有東西被按下或移動，不知道是哪個鍵",
+  "set_music": "跟著音樂打鼓",
+  "set_sleep": "睡著",
+  "set_sleep_desc": "一分鐘沒有打字或音樂後"
+}

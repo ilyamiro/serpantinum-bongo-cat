@@ -1,0 +1,9 @@
+{
+  "description": "Een kat die meetrommelt terwijl je typt en er muziek speelt",
+  "taps": "Tikken: {count}",
+  "set_typing": "Trommelen tijdens het typen",
+  "set_typing_desc": "De kat weet alleen dat er iets is ingedrukt of bewogen, nooit welke toets",
+  "set_music": "Trommelen op muziek",
+  "set_sleep": "In slaap vallen",
+  "set_sleep_desc": "Na een minuut zonder typen of muziek"
+}

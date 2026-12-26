@@ -1,0 +1,9 @@
+{
+  "description": "Eine Katze, die mittrommelt, während du tippst und Musik läuft",
+  "taps": "Schläge: {count}",
+  "set_typing": "Beim Tippen trommeln",
+  "set_typing_desc": "Die Katze erfährt nur, dass etwas gedrückt oder bewegt wurde, nie welche Taste",
+  "set_music": "Zur Musik trommeln",
+  "set_sleep": "Einschlafen",
+  "set_sleep_desc": "Nach einer Minute ohne Tippen oder Musik"
+}

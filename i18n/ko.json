@@ -1,0 +1,9 @@
+{
+  "description": "입력하거나 음악이 나올 때 북을 치는 고양이",
+  "taps": "두드린 횟수: {count}",
+  "set_typing": "입력할 때 북 치기",
+  "set_typing_desc": "고양이는 무언가 눌리거나 움직였다는 것만 알고 어떤 키인지는 모릅니다",
+  "set_music": "음악에 맞춰 북 치기",
+  "set_sleep": "잠들기",
+  "set_sleep_desc": "입력과 음악이 없는 채로 1분 후"
+}

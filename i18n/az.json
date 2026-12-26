@@ -1,0 +1,9 @@
+{
+  "description": "Siz yazanda və musiqi çalanda təbil çalan pişik",
+  "taps": "Vuruşlar: {count}",
+  "set_typing": "Yazarkən təbil çal",
+  "set_typing_desc": "Pişik yalnız nəyinsə basıldığını və ya tərpəndiyini bilir, hansı düymə olduğunu yox",
+  "set_music": "Musiqi ilə təbil çal",
+  "set_sleep": "Yuxuya get",
+  "set_sleep_desc": "Bir dəqiqə yazı və musiqi olmadıqda"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Bongo Cat",
+  "description": "A cat that drums along while you type and while music plays",
+  "taps": "Taps: {count}",
+  "set_typing": "Drum while you type",
+  "set_typing_desc": "The cat only learns that something was pressed or moved, never which key",
+  "set_music": "Drum to music",
+  "set_sleep": "Fall asleep",
+  "set_sleep_desc": "After a minute without typing or music"
+}

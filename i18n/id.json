@@ -1,0 +1,9 @@
+{
+  "description": "Kucing yang ikut menabuh saat Anda mengetik dan musik diputar",
+  "taps": "Ketukan: {count}",
+  "set_typing": "Menabuh saat mengetik",
+  "set_typing_desc": "Kucing hanya tahu ada yang ditekan atau digerakkan, bukan tombol yang mana",
+  "set_music": "Menabuh mengikuti musik",
+  "set_sleep": "Tertidur",
+  "set_sleep_desc": "Setelah satu menit tanpa mengetik atau musik"
+}

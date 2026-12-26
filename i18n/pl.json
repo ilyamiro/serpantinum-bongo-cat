@@ -1,0 +1,9 @@
+{
+  "description": "Kot, który bębni, gdy piszesz i gdy gra muzyka",
+  "taps": "Uderzenia: {count}",
+  "set_typing": "Bębnij podczas pisania",
+  "set_typing_desc": "Kot wie tylko, że coś naciśnięto lub poruszono, nigdy który klawisz",
+  "set_music": "Bębnij do muzyki",
+  "set_sleep": "Zasypianie",
+  "set_sleep_desc": "Po minucie bez pisania i muzyki"
+}

@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "serpantinum.bongo-cat",
+  "name": "@name",
+  "version": "1.0.0",
+  "description": "@description",
+  "authors": ["ilyamiro"],
+  "license": "MIT",
+  "homepage": "https://github.com/ilyamiro/serpantinum-bongo-cat",
+  "tags": ["fun", "cat", "pet", "music"],
+  "api": 1,
+  "icon": "󰄛",
+  "i18n": "i18n",
+  "permissions": ["media"],
+  "main": "Main.qml",
+  "contributes": {
+    "barModules": [
+      { "id": "cat", "name": "@name", "icon": "󰄛", "face": "BarCat.qml" }
+    ],
+    "widgets": [
+      {
+        "id": "cat",
+        "name": "@name",
+        "icon": "󰄛",
+        "file": "CatWidget.qml",
+        "defaultWidth": 304,
+        "defaultHeight": 180
+      }
+    ],
+    "settings": [
+      { "key": "typing", "type": "switch", "label": "@set_typing", "description": "@set_typing_desc", "default": true },
+      { "key": "music", "type": "switch", "label": "@set_music", "default": true },
+      { "key": "sleep", "type": "switch", "label": "@set_sleep", "description": "@set_sleep_desc", "default": true }
+    ]
+  }
+}

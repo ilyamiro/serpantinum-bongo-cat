@@ -1,0 +1,9 @@
+{
+  "description": "Um gato que toca bongô enquanto você digita e a música toca",
+  "taps": "Toques: {count}",
+  "set_typing": "Tocar enquanto você digita",
+  "set_typing_desc": "O gato só sabe que algo foi pressionado ou movido, nunca qual tecla",
+  "set_music": "Tocar com a música",
+  "set_sleep": "Adormecer",
+  "set_sleep_desc": "Após um minuto sem digitação nem música"
+}

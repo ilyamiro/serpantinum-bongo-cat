@@ -1,0 +1,9 @@
+{
+  "description": "Un chat qui joue du bongo pendant que vous tapez et que la musique joue",
+  "taps": "Coups : {count}",
+  "set_typing": "Jouer pendant la frappe",
+  "set_typing_desc": "Le chat sait seulement que quelque chose a été pressé ou déplacé, jamais quelle touche",
+  "set_music": "Jouer avec la musique",
+  "set_sleep": "S'endormir",
+  "set_sleep_desc": "Après une minute sans frappe ni musique"
+}
