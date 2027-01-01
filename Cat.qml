@@ -1,4 +1,5 @@
 import QtQuick
+import QtQuick.Effects
 import QtQuick.Window
 import qs.sdk
 
@@ -7,6 +8,7 @@ Item {
 
     required property var plugin
     property bool live: true
+    property color tint: "#ffffff"
 
     readonly property real ratio: 355 / 210
     readonly property var main: live ? plugin.main : null
@@ -42,22 +44,31 @@ Item {
         height: width / root.ratio
         anchors.centerIn: parent
 
-        Repeater {
-            model: ["up", "left", "right"]
+        Item {
+            anchors.fill: parent
+            layer.enabled: !Qt.colorEqual(root.tint, "#ffffff")
+            layer.effect: MultiEffect {
+                colorization: 1
+                colorizationColor: root.tint
+            }
+
+            Repeater {
+                model: ["up", "left", "right"]
+
+                Art {
+                    required property string modelData
+
+                    anchors.fill: parent
+                    name: modelData
+                    visible: root.pose === modelData
+                }
+            }
 
             Art {
-                required property string modelData
-
                 anchors.fill: parent
-                name: modelData
-                visible: root.pose === modelData
+                name: "blink"
+                visible: root.happy || root.asleep
             }
-        }
-
-        Art {
-            anchors.fill: parent
-            name: "blink"
-            visible: root.happy || root.asleep
         }
 
         Art {

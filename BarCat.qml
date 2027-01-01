@@ -10,6 +10,7 @@ BarFace {
 
     Cat {
         plugin: root.plugin
+        tint: plugin.theme.accentColor(plugin.setting("barAccent", "#ffffff"))
         live: root.visible && root.barShown && !root.isPreview
         height: root.isVertical ? width / ratio : Math.round(root.barHeight * 0.76)
         width: root.isVertical ? Math.round(root.barHeight * 0.86) : height * ratio
